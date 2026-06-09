@@ -1,8 +1,10 @@
-const o = {
-  run: async (n) => {
-    console.log("COUCOU", n);
+const a = {
+  run: async () => {
+    await WA.onInit(), WA.chat.onChatMessage(() => {
+      WA.chat.sendChatMessage("こんにちは！何かお手伝いできますか？", "Bot");
+    });
   }
 };
 export {
-  o as default
+  a as default
 };
